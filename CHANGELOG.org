@@ -6,7 +6,170 @@
 ** Fixes
 ** Breaking
 ** Maintenance
+1. Bump allocator-api2 from 0.2.21 to 0.2.22
+2. Bump android_system_properties from 0.1.6 to 0.1.7
+3. Bump anstream from 1.0.0 to 1.0.1
+4. Bump anstyle from 1.0.14 to 1.0.15
+5. Bump anstyle-parse from 1.0.0 to 1.0.1
+6. Bump anstyle-query from 1.1.5 to 1.1.6
+7. Bump anstyle-wincon from 3.0.11 to 3.0.12
+8. Bump arc-swap from 1.9.2 to 1.9.5
+9. Bump async-trait from 0.1.92 to 0.1.96
+10. Bump autocfg from 1.5.1 to 1.5.2
+11. Bump axum-extra from 0.12.6 to 0.12.7
+12. Bump bitflags from 2.13.2 to 2.13.4
+13. Bump block-buffer from 0.12.1 to 0.12.3
+14. Bump bstr from 1.13.1 to 1.14.0
+15. Bump bumpalo from 3.20.3 to 3.20.4
+16. Bump byteorder from 1.5.0 to 1.5.1
+17. Bump bytes from 1.12.1 to 1.12.2
+18. Bump cc from 1.5.0 to 1.17.0
+19. Bump chrono from 0.4.45 to 0.4.46
+20. Bump clap from 4.6.7 to 4.6.10
+21. Bump clap_builder from 4.6.7 to 4.6.10
+22. Bump clap_derive from 4.6.7 to 4.6.9
+23. Bump clap_lex from 1.1.1 to 1.1.2
+24. Bump colorchoice from 1.0.5 to 1.0.6
+25. Bump const-oid from 0.10.2 to 0.10.3
+26. Bump cpufeatures from 0.3.1 to 0.3.2
+27. Bump crc32fast from 1.5.2 to 1.5.6
+28. Bump defmt from 0.3.100 to 0.3.101
+29. Bump defmt from 1.1.1 to 1.2.0
+30. Bump defmt-macros from 1.1.1 to 1.2.0
+31. Bump defmt-parser from 1.0.0 to 1.1.0
+32. Bump deranged from 0.5.8 to 0.5.9
+33. Bump either from 1.18.0 to 1.19.0
+34. Bump encoding_rs from 0.8.42 to 0.8.44
+35. Bump equivalent from 1.0.2 to 1.0.3
+36. Bump errno from 0.3.14 to 0.3.15
+37. Bump filetime from 0.2.29 to 0.2.30
+38. Bump find-msvc-tools from 0.1.14 to 0.1.19
+39. Bump form_urlencoded from 1.2.2 to 1.2.3
+40. Bump getrandom from 0.4.3 to 0.4.4
+41. Bump gix-imara-diff from 0.3.0 to 0.3.5
+42. Bump gix-macros from 0.2.0 to 0.2.3
+43. Bump hashbrown from 0.17.1 to 0.17.2
+44. Bump hashlink from 0.12.2 to 0.12.3
+45. Bump http from 1.5.0 to 1.6.0
+46. Bump httpdate from 1.0.3 to 1.0.4
+47. Bump hybrid-array from 0.4.15 to 0.4.16
+48. Bump hyper from 1.11.1 to 1.13.1
+49. Bump hyper-rustls from 0.27.10 to 0.27.11
+50. Bump hyper-util from 0.1.21 to 0.1.23
+51. Bump icu_collections from 2.3.0 to 2.4.0
+52. Bump icu_locale_core from 2.3.0 to 2.4.0
+53. Bump icu_normalizer from 2.3.0 to 2.4.0
+54. Bump icu_normalizer_data from 2.3.0 to 2.4.0
+55. Bump icu_properties from 2.3.0 to 2.4.0
+56. Bump icu_properties_data from 2.3.0 to 2.4.0
+57. Bump icu_provider from 2.3.1 to 2.4.0
+58. Bump indexmap from 2.14.2 to 2.15.0
+59. Bump ipnet from 2.12.2 to 2.12.3
+60. Bump itoa from 1.0.18 to 1.0.19
+61. Bump jiff from 0.2.37 to 0.2.46
+62. Bump jiff-core from 0.1.1 to 0.1.8
+63. Bump jiff-static from 0.2.37 to 0.2.46
+64. Bump jiff-tzdb from 0.1.8 to 0.1.10
+65. Bump jni from 0.22.4 to 0.22.5
+66. Bump jni-macros from 0.22.4 to 0.22.5
+67. Bump js-sys from 0.3.106 to 0.3.109
+68. Bump lazy_static from 1.5.0 to 1.5.1
+69. Bump libc from 0.2.189 to 0.2.192
+70. Bump litrs from 1.0.0 to 1.1.0
+71. Bump log from 0.4.34 to 0.4.35
+72. Bump memchr from 2.8.3 to 2.8.4
+73. Bump memmap2 from 0.9.11 to 0.9.12
+74. Bump mime from 0.3.17 to 0.3.18
+75. Bump mio from 1.2.3 to 1.2.6
+76. Bump openssl-probe from 0.2.1 to 0.2.2
+77. Bump owo-colors from 4.4.0 to 4.4.2
+78. Bump pin-project from 1.1.13 to 1.2.0
+79. Bump pin-project-internal from 1.1.13 to 1.2.0
+80. Bump pin-project-lite from 0.2.17 to 0.2.19
+81. Bump powerfmt from 0.2.0 to 0.2.1
+82. Bump proc-macro2 from 1.0.107 to 1.0.113
+83. Bump prodash from 31.0.0 to 31.0.1
+84. Bump r-efi from 6.0.0 to 7.2.0
+85. Bump rand from 0.10.3 to 0.10.5
+86. Bump rand_pcg from 0.10.2 to 0.10.3
+87. Bump regex-automata from 0.4.18 to 0.4.19
+88. Bump regex-syntax from 0.8.11 to 0.8.12
+89. Bump reqwest from 0.13.5 to 0.13.6
+90. Bump rust-embed from 8.12.0 to 8.14.0
+91. Bump rust-embed-impl from 8.12.0 to 8.14.0
+92. Bump rust-embed-utils from 8.12.0 to 8.14.0
+93. Bump rustc-hash from 2.1.3 to 2.1.5
+94. Bump rustix from 1.1.5 to 1.1.7
+95. Bump rustls-native-certs from 0.8.4 to 0.8.5
+96. Bump rustls-pki-types from 1.15.1 to 1.16.0
+97. Bump ryu from 1.0.23 to 1.0.24
+98. Bump schannel from 0.1.29 to 0.1.31
+99. Bump schemars from 1.2.2 to 1.2.3
+100. Bump schemars_derive from 1.2.2 to 1.2.3
+101. Bump sd-notify from 0.5.0 to 0.5.1
+102. Bump serde from 1.0.229 to 1.0.230
+103. Bump serde_core from 1.0.229 to 1.0.230
+104. Bump serde_derive from 1.0.229 to 1.0.230
+105. Bump serde_spanned from 1.1.1 to 1.1.3
+106. Bump serde_with from 3.23.0 to 3.25.0
+107. Bump serde_with_macros from 3.23.0 to 3.25.0
+108. Bump sha2 from 0.11.0 to 0.11.3
+109. Bump signal-hook-registry from 1.4.8 to 1.4.9
+110. Bump simd_cesu8 from 1.2.0 to 1.2.1
+111. Bump smallvec from 1.16.2 to 1.16.8
+112. Bump socket2 from 0.6.5 to 0.6.7
+113. Bump syn from 3.0.6 to 3.0.15
+114. Bump sync_wrapper from 1.0.2 to 1.0.3
+115. Bump thiserror from 2.0.21 to 2.0.32
+116. Bump thiserror-impl from 2.0.21 to 2.0.32
+117. Bump tinystr from 0.8.4 to 0.8.5
+118. Bump tokio from 1.53.1 to 1.55.1
+119. Bump tokio-rustls from 0.26.5 to 0.26.6
+120. Bump tokio-util from 0.7.19 to 0.7.20
+121. Bump toml from 1.1.6+spec-1.1.0 to 1.2.3+spec-1.1.0
+122. Bump toml_datetime from 1.1.1+spec-1.1.0 to 1.1.3+spec-1.1.0
+123. Bump toml_parser from 1.1.3+spec-1.1.0 to 1.1.7+spec-1.1.0
+124. Bump toml_writer from 1.1.2+spec-1.1.0 to 1.2.0+spec-1.1.0
+125. Bump tracing from 0.1.44 to 0.1.45
+126. Bump tracing-attributes from 0.1.31 to 0.1.32
+127. Bump tracing-core from 0.1.36 to 0.1.37
+128. Bump tracing-serde from 0.2.0 to 0.2.1
+129. Bump tracing-subscriber from 0.3.23 to 0.3.24
+130. Bump unicase from 2.9.0 to 2.10.0
+131. Bump unicode-ident from 1.0.26 to 1.0.27
+132. Bump unicode-normalization from 0.1.25 to 0.1.26
+133. Bump utf8_iter from 1.0.4 to 1.1.0
+134. Bump walkdir from 2.5.0 to 2.5.1
+135. Bump want from 0.3.1 to 0.3.2
+136. Bump wasm-bindgen from 0.2.129 to 0.2.132
+137. Bump wasm-bindgen-futures from 0.4.79 to 0.4.82
+138. Bump wasm-bindgen-macro from 0.2.129 to 0.2.132
+139. Bump wasm-bindgen-macro-support from 0.2.129 to 0.2.132
+140. Bump wasm-bindgen-shared from 0.2.129 to 0.2.132
+141. Bump web-sys from 0.3.106 to 0.3.109
+142. Bump winnow from 1.0.4 to 1.0.5
+143. Bump yoke from 0.8.3 to 0.8.4
+144. Bump yoke-derive from 0.8.3 to 0.8.4
+145. Bump zerocopy from 0.8.58 to 0.8.66
+146. Bump zerocopy-derive from 0.8.58 to 0.8.66
+147. Bump zeroize from 1.9.0 to 1.9.2
+148. Bump zerovec from 0.11.8 to 0.11.9
+149. Bump zerovec-derive from 0.11.6 to 0.11.7
+150. Bump zlib-rs from 0.6.8 to 0.6.10
 ** Security
+1. Bump cookie from 0.18.2 to 0.18.4 (RUSTSEC-2026-0594)
+2. Bump curve25519-dalek from 4.1.3 to 4.1.4 (RUSTSEC-2026-0620)
+3. Bump quinn-proto from 0.11.18 to 0.11.19 (RUSTSEC-2026-0523,
+   RUSTSEC-2026-0524)
+4. Bump quinn-udp from 0.5.15 to 0.5.16 (RUSTSEC-2026-0538)
+5. Bump rustls from 0.23.45 to 0.23.49 (RUSTSEC-2026-0346, RUSTSEC-2026-0349,
+   RUSTSEC-2026-0347, RUSTSEC-2026-0346, RUSTSEC-2026-0348, RUSTSEC-2026-0349)
+6. Bump rustls-webpki from 0.103.15 to 0.103.17 (RUSTSEC-2026-0098,
+   RUSTSEC-2026-0099, RUSTSEC-2026-0382, RUSTSEC-2026-0104, RUSTSEC-2026-0382)
+7. Bump serde_json from 1.0.151 to 1.0.158 (RUSTSEC-2026-0659,
+   RUSTSEC-2026-0650, RUSTSEC-2026-0649)
+8. Bump url from 2.5.8 to 2.5.9 (RUSTSEC-2026-0592)
+9. Bump webpki-root-certs from 1.0.9 to 1.0.12 (RUSTSEC-2026-0383)
 * v0.149.0
 ** Added
 1. =llms.org= numbers its prose rules and adds one asking for numbered lists.
